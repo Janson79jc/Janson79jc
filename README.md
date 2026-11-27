@@ -35,10 +35,15 @@ That realization shifted my primary focus from vertical domain delivery to **dis
 Turning empirical findings on autonomous coding failure modes into **offline, cross-stack verification tools** for high-autonomy AI development:
 
 - **[`unrig`](https://github.com/Janson79jc/unrig)** · [![PyPI](https://img.shields.io/pypi/v/unrig.svg)](https://pypi.org/project/unrig/) [![npm](https://img.shields.io/npm/v/%40janson79jc%2Funrig.svg)](https://www.npmjs.com/package/@janson79jc/unrig)  
-  *Pre-commit & tool-time anti-cheat referee* — Zero-dependency `PreToolUse`/`Stop` hooks, `CounterMultiset` incremental diff referee, JUnit freshness gates, and isolated `[🛑]` blind review across Claude Code, Antigravity, Gemini CLI, and Codex CLI.
+  *Pre-commit & tool-time anti-cheat referee* — Zero-dependency `PreToolUse`/`Stop` hooks, `CounterMultiset` incremental diff referee, JUnit freshness gates, and isolated read-only blind review across Claude Code, Antigravity, Gemini CLI, and Codex CLI.
 
+- **`unrig-xray`** *(Upcoming)*  
+  *Codebase navigation & structural X-ray for coding agents* — Incrementally maps full-stack call chains and exact line coordinates while flagging hollow stubs, dead routes, and read-only write endpoints without whole-file reads.
 
-> **External Field Validation:** Applied the underlying vacuity, Type-2 clone-stratification, and import-DAG blast-radius auditing pipeline to an independent 17.37M-line AI-assisted Lean 4 formalization corpus in [`lean4-static-audit`](https://github.com/Janson79jc/lean4-static-audit).
+- **`Topological Cockpit`** *(Upcoming)*  
+  *Zero-reading visual verification cockpit* — Projects AI-generated repositories into an interactive architectural topology so Vibe Coding builders can verify feature completeness and boundary compliance without reading code line-by-line.
+
+> **External Field Validation:** Applied the underlying vacuity, clone-stratification, and import-DAG blast-radius auditing pipeline to an independent external AI-assisted Lean 4 formalization corpus in [`lean4-static-audit`](https://github.com/Janson79jc/lean4-static-audit).
 
 ---
 

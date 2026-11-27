@@ -37,11 +37,6 @@ Turning empirical findings on autonomous coding failure modes into **offline, cr
 - **[`unrig`](https://github.com/Janson79jc/unrig)** · [![PyPI](https://img.shields.io/pypi/v/unrig.svg)](https://pypi.org/project/unrig/) [![npm](https://img.shields.io/npm/v/%40janson79jc%2Funrig.svg)](https://www.npmjs.com/package/@janson79jc/unrig)  
   *Pre-commit & tool-time anti-cheat referee* — Zero-dependency `PreToolUse`/`Stop` hooks, `CounterMultiset` incremental diff referee, JUnit freshness gates, and isolated `[🛑]` blind review across Claude Code, Antigravity, Gemini CLI, and Codex CLI.
 
-- **`unrig-xray`** *(Open-Sourcing Soon)*  
-  *Structural X-ray & LLM deception prosecution* — Cross-stack endpoint wiring tracer, Architectural Address Book (`AAB`) context compressor (`85%–97%`), `1:1` rewrite parity diff, and isolated suspect-slice adjudication.
-
-- **`Topological Cockpit`** *(Open-Sourcing Soon)*  
-  *Zero-reading architectural verification cockpit (Paper 5 companion)* — Projects AI-generated repositories into an interactive `L0–L3` causal topology so Vibe Coding builders can audit completeness and cross-boundary compliance without reading boilerplate line-by-line.
 
 > **External Field Validation:** Applied the underlying vacuity, Type-2 clone-stratification, and import-DAG blast-radius auditing pipeline to an independent 17.37M-line AI-assisted Lean 4 formalization corpus in [`lean4-static-audit`](https://github.com/Janson79jc/lean4-static-audit).
 
